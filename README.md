@@ -12,7 +12,7 @@ frontend design, usability, and system architecture.
 
 - **Name:** Shivang Bhardwaj  
 - **Email:** bhardwajshivang57@gmail.com  
-- **GitHub:** https://github.com/USERNAME  
+- **GitHub:** https://github.com/bhardwajshivang57-spec  
 
 > Note:  
 > This project was primarily designed and implemented by **Shivang Bhardwaj** as part
